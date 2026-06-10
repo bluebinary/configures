@@ -1,5 +1,9 @@
 # Configures Library Change Log
 
+## [0.9.4] - 2026-06-09
+### Added
+- Support for the `Runtime` class which can be used to hold and share runtime configuration across an application.
+
 ## [0.9.3] - 2026-02-11
 ### Added
 - Support JSON configuration files with optional single- and multi-line comments and trailing commas.
