@@ -1,5 +1,7 @@
 from configures.secrets import Secrets
 
+from configures.runtime import Runtime
+
 from configures.exceptions import (
     ConfiguresError,
     ConfigurationError,
@@ -31,6 +33,8 @@ __all__ = [
     "ConfigurationError",
     # Secrets Class
     "Secrets",
+    # Runtime Class
+    "Runtime",
     # Configuration Classes
     "Configuration",
     # Specification Classes

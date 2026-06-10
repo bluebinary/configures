@@ -329,6 +329,36 @@ instance that is associated with the variable.
 
 * `default` (`object`) – The `default` property returns the default, if any, of the variable.
 
+#### Runtime Class Methods & Properties
+
+The `Runtime` class offers the following methods:
+
+ * `__getattr__` (`object`) – the `__getattr__()` magic method supports getting an attribute and its value from the `Runtime` class.
+
+ * `__setattr__` – the `__setattr__()` magic method supports setting an attribute and its value on the `Runtime` class.
+
+ * `__delattr__` – the `__delattr__()` magic method supports deleting an attribute from the `Runtime` class.
+
+ * `has` (`bool`) – the `has()` method supports checking if a named attribute exists on the `Runtime` class. The method supports the following arguments:
+
+   * `name` (`str`) – (required) the `name` argument is used to specify the name of the attribute to check.
+
+ * `get` (`object`) – the `get()` method supports getting an attribute and its value from the `Runtime` class. The method supports the following arguments:
+
+   * `name` (`str`) – (required) the `name` argument is used to specify the name of the attribute to get.
+
+   * `default` (`object`) – (optional) the `default` argument is used to specify the optional default value that will be returned if the named attribute does not exist. The `default` argument has a default value of `None`.
+
+ * `set` – the `set()` method supports setting an attribute and its value on the `Runtime` class. The method supports the following arguments:
+
+   * `name` (`str`) – (required) the `name` argument is used to specify the name of the attribute to set.
+
+   * `value` (`object`) – (required) the `value` argument is used to specify the value of the attribute to set.
+
+ * `unset` – the `unset()` method supports deleting (unsetting) a named attribute on the `Runtime` class. The method supports the following arguments:
+
+   * `name` (`str`) – (required) the `name` argument is used to specify the name of the attribute to delete.
+
 <a id="specification"></a>
 ### Configuration Specifications
 
@@ -339,7 +369,7 @@ A configuration specification file may be provided in one of three supported for
 a `.spec` file name extension; a JSON file that provides a dictionary of secrets and their
 corresponding specifications, with a `.json` file name extension, or a YAML file that
 provides a dictionary of secrets and their corresponding specifications, with a `.yaml` or
-`.yml` file name extension. These are summarized in the table below:
+`.yml` file name extension. These are summarised in the table below:
 
 | Specification Format | File Extensions   | Summary                                                          |
 |----------------------|:-----------------:|------------------------------------------------------------------|
